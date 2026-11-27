@@ -1,5 +1,7 @@
 __pycache__/
-*.py[cod]
+*.pyc
+*.pyo
+*.pyd
 *$py.class
 *.so
 .Python
@@ -21,6 +23,8 @@ env/
 .idea/
 .DS_Store
 Thumbs.db
+
+/results
 
 *.faiss
 *.pkl

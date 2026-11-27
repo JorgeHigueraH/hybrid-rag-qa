@@ -1,0 +1,442 @@
+[
+  {
+    "question": "What text-to-image model was released by Stability AI in 2022?",
+    "answer": "Stable Diffusion",
+    "context": null
+  },
+  {
+    "question": "Which language group is spoken most widely in Mediterranean Europe?",
+    "answer": "Romance languages",
+    "context": "c01761"
+  },
+  {
+    "question": "Who persuaded Sun Quan to establish his capital at Nanjing?",
+    "answer": "Liu Bei",
+    "context": "c03387"
+  },
+  {
+    "question": "At what point does the Yellowstone River join the Missouri River?",
+    "answer": "North Dakota",
+    "context": "c18740"
+  },
+  {
+    "question": "Who played Joel in HBO's The Last of Us?",
+    "answer": "Pedro Pascal",
+    "context": null
+  },
+  {
+    "question": "What name was Pope Saint John XXIII given at birth?",
+    "answer": "Angelo Giuseppe Roncalli",
+    "context": "c12654"
+  },
+  {
+    "question": "Which former managing director of Goldman Sachs's international division serves as president of the European Central Bank?",
+    "answer": "Mario Draghi",
+    "context": "c12708"
+  },
+  {
+    "question": "Which country became NATO's 31st member in 2023?",
+    "answer": "Finland",
+    "context": null
+  },
+  {
+    "question": "Both, I think.",
+    "answer": null,
+    "context": null
+  },
+  {
+    "question": "What is the meaning of Hayastantsis?",
+    "answer": "those that are from Armenia",
+    "context": "c18060"
+  },
+  {
+    "question": "When was the baptistery of the Basilica of Sant'Ambrogio torn down?",
+    "answer": "the 15th century",
+    "context": "c17653"
+  },
+  {
+    "question": "Which Dutch museum held a major Vermeer exhibition in 2023?",
+    "answer": "Rijksmuseum",
+    "context": null
+  },
+  {
+    "question": "Whom did Spielberg start dating in 1976?",
+    "answer": "Amy Irving",
+    "context": "c15148"
+  },
+  {
+    "question": "Researchers date the oldest known full-body impression of a flying insect to which period?",
+    "answer": "Carboniferous",
+    "context": "c13443"
+  },
+  {
+    "question": "Who arranged a treaty with the Makoko people?",
+    "answer": "Pierre de Brazza",
+    "context": "c01254"
+  },
+  {
+    "question": "Which was the first compact Mac to include both a 20 MB internal hard drive and an expansion slot?",
+    "answer": "The Macintosh SE",
+    "context": "c06538"
+  },
+  {
+    "question": "Fix it.",
+    "answer": null,
+    "context": null
+  },
+  {
+    "question": "What were the names of Nintendo's two turbo controllers for the NES?",
+    "answer": "NES Advantage and the NES Max",
+    "context": "c07343"
+  },
+  {
+    "question": "When was deuterium discovered?",
+    "answer": "1931",
+    "context": "c02648"
+  },
+  {
+    "question": "Who was wrongly credited with saying, \"The Battle of Waterloo was won on the playing-fields of Eton\"?",
+    "answer": "Duke of Wellington",
+    "context": "c11817"
+  },
+  {
+    "question": "When did Lord Kinnard pass away?",
+    "answer": "Lord Kinnaird. Kinnaird died in 1923,",
+    "context": "c11047"
+  },
+  {
+    "question": "In what year was Gelug granted the right to conduct the New Year's prayer?",
+    "answer": "1518",
+    "context": "c00201"
+  },
+  {
+    "question": "Undo that.",
+    "answer": null,
+    "context": null
+  },
+  {
+    "question": "Actually, never mind.",
+    "answer": null,
+    "context": null
+  },
+  {
+    "question": "Continue from there.",
+    "answer": null,
+    "context": null
+  },
+  {
+    "question": "Which instrument was taught by Chopin's mother?",
+    "answer": "piano",
+    "context": "c00073"
+  },
+  {
+    "question": "When was Dyrrachium captured by the Normans?",
+    "answer": "1082",
+    "context": "c19041"
+  },
+  {
+    "question": "To which area of the brain do reticular neurons send signals?",
+    "answer": "the thalamus",
+    "context": "c04440"
+  },
+  {
+    "question": "Probably not.",
+    "answer": null,
+    "context": null
+  },
+  {
+    "question": "In which chapel does King George's body currently lie?",
+    "answer": "King George VI Memorial Chapel",
+    "context": "c13061"
+  },
+  {
+    "question": "Which character did Madonna portray in A League of Their Own?",
+    "answer": "Mae Mordabito",
+    "context": "c09414"
+  },
+  {
+    "question": "By 2002, what percentage of African Americans had ancestry from multiple races?",
+    "answer": "over 75%",
+    "context": "c07501"
+  },
+  {
+    "question": "Which widely followed sport was played in Namibia for the first time in 1995?",
+    "answer": "Inline hockey",
+    "context": "c17176"
+  },
+  {
+    "question": "What term does the Internet Archive use to characterize the Wayback Machine?",
+    "answer": "three dimensional index",
+    "context": "c01401"
+  },
+  {
+    "question": "What was your previous answer?",
+    "answer": null,
+    "context": null
+  },
+  {
+    "question": "Which Frenchman exerted a major influence on Presbyterianism?",
+    "answer": "John Calvin",
+    "context": "c09167"
+  },
+  {
+    "question": "What time does the clock on my wall show?",
+    "answer": null,
+    "context": null
+  },
+  {
+    "question": "Who developed the Weston film-speed ratings?",
+    "answer": "Edward Faraday Weston (1878–1971) and his father Dr. Edward Weston (1850–1936)",
+    "context": "c08720"
+  },
+  {
+    "question": "In what year did Hudson first present his two-hour daylight-saving theory to the Wellington Philosophical Society?",
+    "answer": "1895",
+    "context": "c03186"
+  },
+  {
+    "question": "What was Brian May and Roger Taylor's pre-Queen band called?",
+    "answer": "Smile",
+    "context": "c09106"
+  },
+  {
+    "question": "Who won the 2023 Nobel Prize in Economic Sciences?",
+    "answer": "Claudia Goldin",
+    "context": null
+  },
+  {
+    "question": "Which decade constituted the pharmaceutical industry's \"golden era\"?",
+    "answer": "1990s",
+    "context": "c07634"
+  },
+  {
+    "question": "What was the Polish revolutionary movement that the Warsaw Pact did not manage to suppress called?",
+    "answer": "Solidarity",
+    "context": "c01997"
+  },
+  {
+    "question": "Who created the Newer Orthography?",
+    "answer": "Eduard Ahrens",
+    "context": "c03080"
+  },
+  {
+    "question": "During which period did Brahmanism begin spreading eastward?",
+    "answer": "2nd or 3rd centuries",
+    "context": "c00858"
+  },
+  {
+    "question": "Which videoconferencing product did IBM and PictureTel both work on?",
+    "answer": "PCS/1",
+    "context": "c05990"
+  },
+  {
+    "question": "Which country hosted the 2023 BRICS summit?",
+    "answer": "South Africa",
+    "context": null
+  },
+  {
+    "question": "At what location was a hoard dating from Visigothic Spain discovered?",
+    "answer": "Guarrazar",
+    "context": "c04807"
+  },
+  {
+    "question": "Is that the one you meant?",
+    "answer": null,
+    "context": null
+  },
+  {
+    "question": "Repeat what you said at the beginning.",
+    "answer": null,
+    "context": null
+  },
+  {
+    "question": "Whose writing contains the earliest known use of 'Armenians'?",
+    "answer": "Hecataeus of Miletus",
+    "context": "c18051"
+  },
+  {
+    "question": "When did Maria Deraismes undergo initiation into Freemasonry?",
+    "answer": "1882",
+    "context": "c07767"
+  },
+  {
+    "question": "When did Banks mediate negotiations between the king and the East India Company for 700 tons of saltpetre?",
+    "answer": "1673",
+    "context": "c08612"
+  },
+  {
+    "question": "Which journal, founded in 2008, publishes work by law students and professors?",
+    "answer": "The Northwestern Interdisciplinary Law Review",
+    "context": "c12379"
+  },
+  {
+    "question": "What was Callimachus' catalog at the Library of Alexandria called?",
+    "answer": "Pinakes",
+    "context": "c07965"
+  },
+  {
+    "question": "On what date did the Grand Canyon mid-air collision occur?",
+    "answer": "1956",
+    "context": "c05938"
+  },
+  {
+    "question": "What new name was assigned to part of Kearney Boulevard in an effort to reshape the area's image?",
+    "answer": "Brookhaven",
+    "context": "c19467"
+  },
+  {
+    "question": "Which company halted redemptions from three hedge funds in 2007 because of a liquidity crisis?",
+    "answer": "BNP Paribas",
+    "context": "c18268"
+  },
+  {
+    "question": "Hunting played a key role in the emergence of the genus Homo from what?",
+    "answer": "earlier Australopithecines",
+    "context": "c18883"
+  },
+  {
+    "question": "Which gymnast won the women's all-around title at the 2024 Summer Olympics?",
+    "answer": "Simone Biles",
+    "context": null
+  },
+  {
+    "question": "What is Thailand's best-known private institute of technology called?",
+    "answer": "Mahanakorn University of Technology",
+    "context": "c01392"
+  },
+  {
+    "question": "What is on my screen right now?",
+    "answer": null,
+    "context": null
+  },
+  {
+    "question": "What term describes the transfer of genetic material by a means other than reproduction?",
+    "answer": "Horizontal gene transfer",
+    "context": "c04286"
+  },
+  {
+    "question": "When did New Jersey voters approve casino gambling in Atlantic City through a referendum?",
+    "answer": "1976",
+    "context": "c05203"
+  },
+  {
+    "question": "Which of my earlier questions did you get wrong?",
+    "answer": null,
+    "context": null
+  },
+  {
+    "question": "Which two countries are connected by the Viking Link power cable?",
+    "answer": "Denmark and the United Kingdom",
+    "context": null
+  },
+  {
+    "question": "Which high-end electronics line launched by Dell failed to compete with Apple products?",
+    "answer": "XPS",
+    "context": "c07191"
+  },
+  {
+    "question": "What island is believed to be the modern-day equivalent of the one Legazpi named Los Barbudos?",
+    "answer": "Mejit",
+    "context": "c04023"
+  },
+  {
+    "question": "On what date did Thomas Watson, Jr. circulate a letter about IBM employing the best candidates regardless of race, gender, or origin?",
+    "answer": "September 21, 1953",
+    "context": "c14165"
+  },
+  {
+    "question": "When was the first TCM Classic Film Festival held?",
+    "answer": "April 2010",
+    "context": "c11675"
+  },
+  {
+    "question": "When did Richard Francis Burton split from the Ethnological Society of London?",
+    "answer": "1863",
+    "context": "c18681"
+  },
+  {
+    "question": "What was the name of the first aircraft to make a powered flight on another planet?",
+    "answer": "Ingenuity",
+    "context": null
+  },
+  {
+    "question": "When did Arsenal Stadium at Highbury first become the team's home ground?",
+    "answer": "September 1913",
+    "context": "c08243"
+  },
+  {
+    "question": "In Gramme's demonstrations, what distance separated the motors?",
+    "answer": "2 km",
+    "context": "c10172"
+  },
+  {
+    "question": "What did he say about it?",
+    "answer": null,
+    "context": null
+  },
+  {
+    "question": "What type of copper is sensitive to shock?",
+    "answer": "Copper(I) acetylide",
+    "context": "c05527"
+  },
+  {
+    "question": "Which founder of Milton, Massachusetts, also helped formulate Canadian football's rules?",
+    "answer": "Christopher Gwynn",
+    "context": "c14862"
+  },
+  {
+    "question": "What was the name of the King of Normandy with whom Victoria and Albert stayed in 1843 and 1845?",
+    "answer": "King Louis Philippe I",
+    "context": "c07718"
+  },
+  {
+    "question": "Which city became Indonesia's planned new capital?",
+    "answer": "Nusantara",
+    "context": null
+  },
+  {
+    "question": "What effect did the introduction of a non-native snake have on Guam?",
+    "answer": "nearly eliminated the native bird population",
+    "context": "c14663"
+  },
+  {
+    "question": "Who wrote that Baptists called themselves \"the Christians commonly—though falsely—called Anabaptists\"?",
+    "answer": "McBeth",
+    "context": "c11209"
+  },
+  {
+    "question": "Which artist recorded the 2024 hit Espresso?",
+    "answer": "Sabrina Carpenter",
+    "context": null
+  },
+  {
+    "question": "What term denotes the study of communication among animals?",
+    "answer": "zoo semiotics",
+    "context": "c05599"
+  },
+  {
+    "question": "What was the duration of patent protection in Sybaris?",
+    "answer": "one year",
+    "context": "c09052"
+  },
+  {
+    "question": "What organization, modeled on the Freemasons, was established in Bavaria in 1776?",
+    "answer": "Illuminati",
+    "context": "c07287"
+  },
+  {
+    "question": "Into how many municipalities is Portugal partitioned?",
+    "answer": "308",
+    "context": "c18387"
+  },
+  {
+    "question": "What proportion of Kazakhstan's population speaks Russian as its primary language?",
+    "answer": "46%",
+    "context": "c17194"
+  },
+  {
+    "question": "Who won the men's singles title at the 2024 Wimbledon Championships?",
+    "answer": "Carlos Alcaraz",
+    "context": null
+  }
+]
